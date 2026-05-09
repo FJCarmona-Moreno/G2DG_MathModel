@@ -1,17 +1,55 @@
-============================================================
-DATA DICTIONARY: GRADE 2 GLIOMA VOLUMETRIC EVOLUTION DATASET
-============================================================
+======================================================================
+                 ELECTRONIC SUPPLEMENTARY MATERIAL (ESM 2)
+======================================================================
+                 Journal: Bulletin of Mathematical Biology
+----------------------------------------------------------------------
+                     Supplementary Information for:
+Tumor cell dynamics measure and explain matters of clinical relevance 
+in grade 2 diffuse gliomas
+----------------------------------------------------------------------
+Authors
+----------------------------------------------------------------------
 
+Felipe J. Carmona-Moreno - 1
+
+Armando Gallegos - 1
+
+Raúl A. Hernández-Estrada - 2
+
+Miguel A. Osorio-Chavez - 2
+
+Luis E. Ayala-Hernández - 1
+
+Email: quique.a.h@hotmail.com
+
+----------------------------------------------------------------------
+Affiliation
+----------------------------------------------------------------------
+
+1. Department of Exact Sciences and Technology
+University of Guadalajara
+Enrique Díaz de León 1144
+Lagos de Moreno, 47463, Jalisco, Mexico.
+
+2. Servicio de Neurocirugía, Unidad Médica de Alta Especialidad
+Hospital de Especialidades 1 Centro Médico Nacional del Bajío
+Boulevard Adolfo López Mateos and Paseo De Los Insurgentes
+Leon, 37328, Guanajuato, Mexico.
+
+=====================================================================
+=====================================================================
+    DATA DICTIONARY: GRADE 2 GLIOMA VOLUMETRIC EVOLUTION DATASET
+=====================================================================
 1. GENERAL INFORMATION
 ----------------------
-Date of Creation: 09-May-2026 12:09:20
-Software used: MATLAB 25.2.0.3150157 (R2025b) Update 4
+Date of Creation: 23-Dec-2025 14:32:13
+Software used: MATLAB 25.2.0.3042426 (R2025b) Update 2
 
 2. VARIABLE DEFINITIONS
 -----------------------
 Column Name: ID
 - Description: Unique alphanumeric identifier assigned to each patient.
-
+        
 - Data Type: string
 
 - Units: N/A
@@ -24,53 +62,46 @@ Column Name: Source
 - Units: N/A
 
 Column Name: Treatment
-- Description: Type of therapy administered
+- Description: Type of therapy administered during the study period.
 
 - Data Type: categorical
 
 - Units: N/A
 
 Column Name: Treatment_Start
-- Description: Day when treatment began, relative to diagnosis.
+- Description: Day when treatment began, relative to the first magnetic resonance imaging (MRI) during the  study period.
 
 - Data Type: double
 
 - Units: Days
 
 Column Name: Treatment_End
-- Description: Day when treatment ended, relative to diagnosis.
+- Description: Day when treatment ended, relative to the first MRI during the study period.
 
 - Data Type: double
 
 - Units: Days
 
 Column Name: Observation_Number
-- Description: Sequential order of the MRI acquisition.
+- Description: Temporal order of MRI scans.
 
 - Data Type: integer
 
 - Units: N/A
 
 Column Name: Time_days
-- Description: Days elapsed since diagnosis/baseline.
+- Description: Days elapsed since the first MRI scan during the study period.
 
 - Data Type: double
 
 - Units: Days
 
 Column Name: Vol_cm3
-- Description: Tumor volume calculated via MRI segmentation (cm^3).
+- Description: Tumor volume calculated from MRI scans following the methodology described in the corresponding publication.
 
 - Data Type: double
 
 - Units: cm^3
 
-Column Name: Num_Cycles
-- Description: Number of cycles applied
-
-- Data Type: integer
-
-- Units: N/A
-
-============================================================
+=====================================================================
 END OF FILE
