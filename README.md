@@ -47,7 +47,7 @@ To run the code in this repository, you will need:
     Open MATLAB and navigate to the root folder of the cloned repository.
 
 3. Run main simulations:
-    Open the main_results.m script and click Run. This script will automatically load the data from the data/ folder, solve the model for both RT and TMZ cohorts, and save the resulting plots in the figures/ folder.
+    Open the main.m script and click Run. This script will automatically load the data from the data/ folder, solve the model for both RT and TMZ cohorts, and save the resulting plots in the figures/ folder.
 
 **Note**: Ensure that the functions/ and data/ folders are added to your MATLAB path when running the main script.
 
