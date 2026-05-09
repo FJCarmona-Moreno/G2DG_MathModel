@@ -1,2 +1,65 @@
-# G2DG_MathModel
-This repository contains the MATLAB code and anonymized clinical data associated with the original publication. This model is designed to analyze the response dynamics of adult-type diffuse gliomas grade 2 (GDG2) to radiotherapy and temozolomide.
+# G2DG_MathModel - Quantitative assessment of early and late cell death induced by radiotherapy and temozolomide in grade 2 diffuse gliomas and its clinical relevance
+
+This repository contains the MATLAB code and anonymized clinical data associated with the original publication. This model is designed to analyze the response dynamics of adult-type diffuse gliomas grade 2 (GDG2) to radiotherapy (RT) and temozolomide (TMZ).
+
+## 📌 Main Features
+
+* **Survival Fraction Model for TMZ:** Unlike previous models, TMZ was modeled using a survival fraction approach, which allowed, for the first time, a direct comparison of the tumor damage induced by both RT and TMZ.
+* **Clinical Calibration:** Model parameters were estimated using routine Magnetic Resonance Imaging (MRI) data from a large cohort of 68 patients (51 treated with RT and 17 with TMZ).
+* **Relevant Findings:** The model mathematically demonstrates why a 1.8 Gy RT fraction has a higher tumor cytotoxicity than a 150-200 mg/m² TMZ dose, and it explains the success of adjuvant TMZ versus the failure of concurrent TMZ based on tumor cell dynamics.
+
+## 📁 Repository Structure
+
+```text
+├── LICENSE                  # MIT License
+├── README.md                # This file
+├── main_results.m           # Main script to reproduce figures and results
+├── functions/               # ODEs and support functions
+│   ├── glioma_model_ode.m   # Main ODE system
+│   ├── survival_fraction.m  # TMZ model
+│   └── cost_function.m      # Parameter fitting function
+├── data/                    # Anonymized patient data
+│   ├── patient_data.csv     # Routine MRI data
+│   └── parameters.mat       # Estimated parameters for the cohort
+└── figures/                 # Output directory for generated plots
+```
+
+## ⚙️ System Requirements
+
+To run the code in this repository, you will need:
+
+    MATLAB (Tested on version R2025b)
+
+
+## 🚀 Usage Instructions
+
+1. Clone the repository:
+    Download this repository to your local machine
+
+2. Open in MATLAB:
+    Open MATLAB and navigate to the root folder of the cloned repository.
+
+3. Run main simulations:
+    Open the main_results.m script and click Run. This script will automatically load the data from the data/ folder, solve the model for both RT and TMZ cohorts, and save the resulting plots in the figures/ folder.
+
+**Note**: Ensure that the functions/ and data/ folders are added to your MATLAB path when running the main script.
+
+## 📖 How to Cite
+
+If you use this code or the provided clinical data for your own research, please cite our original publication:
+
+@article{Carmona-Moreno2026,
+  title={Quantitative assessment of early and late cell death induced by radiotherapy and temozolomide in grade 2 diffuse gliomas and its clinical relevance},
+  author={Carmona-Moreno, F. J. and Gallegos, A. and Hernández-Estrada, Raúl A. and Osorio-Chávez, Miguel A. and Ayala-Hernández, Luis E.},
+  journal={Bulletin of Mathematical Biology},
+  volume={X},
+  number={X},
+  pages={XX--XX},
+  year={2026},
+  publisher={Springer Nature},
+  doi={10.XXXX/XXXXX}
+}
+
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
