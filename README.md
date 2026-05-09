@@ -11,17 +11,24 @@ This repository contains the MATLAB code and anonymized clinical data associated
 ## 📁 Repository Structure
 
 ```text
-├── LICENSE                  # MIT License
-├── README.md                # This file
-├── main_results.m           # Main script to reproduce figures and results
-├── functions/               # ODEs and support functions
-│   ├── glioma_model_ode.m   # Main ODE system
-│   ├── survival_fraction.m  # TMZ model
-│   └── cost_function.m      # Parameter fitting function
+├── LICENSE                        # MIT License
+├── README.md                      # This file
+├── main.m                         # Main script to reproduce figures
+├── functions/                     # ODEs and support functions
+│   ├── build_treatment_vector.m
+│   ├── load_data.m
+│   ├── load_parameters.m
+│   ├── plot_patient.m
+│   ├── sistema.m
+│   ├── sistema_sinD.m
+│   ├── solEDO.m
+│   ├── solEDO_CatMit.m
+│   ├── solEDO_EarlyDeath.m
+│   └── solve_patient.m
 ├── data/                    # Anonymized patient data
-│   ├── patient_data.csv     # Routine MRI data
-│   └── parameters.mat       # Estimated parameters for the cohort
-└── figures/                 # Output directory for generated plots
+    ├── Dataset.csv          # Patient data
+    ├── Param_Model.csv      # Model parameters for patient
+    └── CODEBOOK.txt        
 ```
 
 ## ⚙️ System Requirements
