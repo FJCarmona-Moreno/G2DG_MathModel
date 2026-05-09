@@ -1,0 +1,76 @@
+============================================================
+DATA DICTIONARY: GRADE 2 GLIOMA VOLUMETRIC EVOLUTION DATASET
+============================================================
+
+1. GENERAL INFORMATION
+----------------------
+Date of Creation: 09-May-2026 12:09:20
+Software used: MATLAB 25.2.0.3150157 (R2025b) Update 4
+
+2. VARIABLE DEFINITIONS
+-----------------------
+Column Name: ID
+- Description: Unique alphanumeric identifier assigned to each patient.
+
+- Data Type: string
+
+- Units: N/A
+
+Column Name: Source
+- Description: Original study or publication source of the data.
+
+- Data Type: string
+
+- Units: N/A
+
+Column Name: Treatment
+- Description: Type of therapy administered
+
+- Data Type: categorical
+
+- Units: N/A
+
+Column Name: Treatment_Start
+- Description: Day when treatment began, relative to diagnosis.
+
+- Data Type: double
+
+- Units: Days
+
+Column Name: Treatment_End
+- Description: Day when treatment ended, relative to diagnosis.
+
+- Data Type: double
+
+- Units: Days
+
+Column Name: Observation_Number
+- Description: Sequential order of the MRI acquisition.
+
+- Data Type: integer
+
+- Units: N/A
+
+Column Name: Time_days
+- Description: Days elapsed since diagnosis/baseline.
+
+- Data Type: double
+
+- Units: Days
+
+Column Name: Vol_cm3
+- Description: Tumor volume calculated via MRI segmentation (cm^3).
+
+- Data Type: double
+
+- Units: cm^3
+
+Column Name: Num_Cycles
+- Description: Number of cycles applied
+
+- Data Type: integer
+
+- Units: N/A
+
+============================================================
+END OF FILE
