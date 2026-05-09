@@ -1,41 +1,3 @@
-======================================================================
-                 ELECTRONIC SUPPLEMENTARY MATERIAL (ESM 2)
-======================================================================
-                 Journal: Bulletin of Mathematical Biology
-----------------------------------------------------------------------
-                     Supplementary Information for:
-Tumor cell dynamics measure and explain matters of clinical relevance 
-in grade 2 diffuse gliomas
-----------------------------------------------------------------------
-Authors
-----------------------------------------------------------------------
-
-Felipe J. Carmona-Moreno - 1
-
-Armando Gallegos - 1
-
-Raúl A. Hernández-Estrada - 2
-
-Miguel A. Osorio-Chavez - 2
-
-Luis E. Ayala-Hernández - 1
-
-Email: quique.a.h@hotmail.com
-
-----------------------------------------------------------------------
-Affiliation
-----------------------------------------------------------------------
-
-1. Department of Exact Sciences and Technology
-University of Guadalajara
-Enrique Díaz de León 1144
-Lagos de Moreno, 47463, Jalisco, Mexico.
-
-2. Servicio de Neurocirugía, Unidad Médica de Alta Especialidad
-Hospital de Especialidades 1 Centro Médico Nacional del Bajío
-Boulevard Adolfo López Mateos and Paseo De Los Insurgentes
-Leon, 37328, Guanajuato, Mexico.
-
 =====================================================================
 =====================================================================
     DATA DICTIONARY: GRADE 2 GLIOMA VOLUMETRIC EVOLUTION DATASET
@@ -103,5 +65,11 @@ Column Name: Vol_cm3
 
 - Units: cm^3
 
+Column Name: Num_Cycles
+- Description: Number of cycles applied
+
+- Data Type: double
+
+- Units: NA
 =====================================================================
 END OF FILE
