@@ -15,6 +15,8 @@ This repository contains the MATLAB code and anonymized clinical data associated
 ├── README.md                      # This file
 ├── main.m                         # Main script to reproduce figures
 ├── functions/                     # ODEs and support functions
+│   ├── analyse_minimum.m
+│   ├── build_tmz_adjuvant_vector.m
 │   ├── build_treatment_vector.m
 │   ├── load_data.m
 │   ├── load_parameters.m
@@ -22,6 +24,8 @@ This repository contains the MATLAB code and anonymized clinical data associated
 │   ├── sistema.m
 │   ├── sistema_sinD.m
 │   ├── solEDO.m
+│   ├── solEDO_Adj.m
+│   ├── solEDO_Adj_Con.m
 │   ├── solEDO_CatMit.m
 │   ├── solEDO_EarlyDeath.m
 │   └── solve_patient.m
@@ -62,7 +66,6 @@ If you use this code or the provided clinical data for your own research, please
   journal={Bulletin of Mathematical Biology},
   volume={X},
   number={X},
-  pages={XX--XX},
   year={2026},
   publisher={Springer Nature},
   doi={10.XXXX/XXXXX}
