@@ -43,5 +43,11 @@ for i = 1:numel(patients)
                  output_dir);
 end
 
+%% 4. Minimum analysis RT29 and RT10
+S_Q       = 0.9824;
+SQ_Ins    = 0.5211;
+Simu_Time = 365 * 30;
+
+analyse_minimum(patients, Simu_Time, S_Q, SQ_Ins, output_dir);
 %% 4. FINAL CLEANUP
 fprintf('Execution completed successfully.\n');
