@@ -28,7 +28,8 @@ This repository contains the MATLAB code and anonymized clinical data associated
 └── data/                    # Anonymized patient data
     ├── Dataset.csv          # Patient data
     ├── Param_Model.csv      # Model parameters for patient
-    └── CODEBOOK.txt        
+    ├── Delta_t_A.m          # 'RT+TMZ_C+TMZ_A' vs 'RT+TMZ_C'
+    └── Delta_t_B.m          # 'RT+TMZ_C+TMZ_A' vs 'RT+TMZ_A'
 ```
 
 ## ⚙️ System Requirements
