@@ -34,12 +34,12 @@ NumCiclos      = patient.Num_Cycles;
 switch patient.Treatment
 
     case 'Radiotherapy'
-        % 5 days/week (Mon–Fri), up to 6 weeks = 30 fractions max
-        % Weekly blocks: days 0,7,14,21,28,35,42 offset by start day
-        aux    = repelem(0:7:42, 5) + ...
-                 repmat(StartTreatment : StartTreatment+4, 1, 7);
-        T_treat = aux(1:NumCiclos)';
-
+    % 5 days/week (Mon-Fri), 6 weeks = 30 fractions
+    % Weekly offset: 0,7,14,21,28,35,42 days from start
+    weekly_offset = repelem(0:7:42, 5);                    % [0,0,0,0,0,7,7,7,7,7,...]
+    daily_offset  = repmat(0:4, 1, 7);                     % [0,1,2,3,4,0,1,2,3,4,...]
+    aux           = weekly_offset + daily_offset + StartTreatment;
+    T_treat       = aux(1:NumCiclos)';
     case 'Temozolomide'
         % 5 consecutive days every 28-day cycle, up to 12 cycles
         aux    = repelem(0:28:1372, 5) + ...
