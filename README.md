@@ -25,7 +25,7 @@ This repository contains the MATLAB code and anonymized clinical data associated
 │   ├── solEDO_CatMit.m
 │   ├── solEDO_EarlyDeath.m
 │   └── solve_patient.m
-├── data/                    # Anonymized patient data
+└── data/                    # Anonymized patient data
     ├── Dataset.csv          # Patient data
     ├── Param_Model.csv      # Model parameters for patient
     └── CODEBOOK.txt        
