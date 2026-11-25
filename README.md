@@ -1,4 +1,4 @@
-# G2DG_MathModel - Quantitative assessment of early and late cell death induced by radiotherapy and temozolomide in grade 2 diffuse gliomas and its clinical relevance
+# G2DG_MathModel - Quantitative Assessment and Clinical Relevance of Radiotherapy and Temozolomide Related Early and Late Cell Death in Grade 2 Diffuse Gliomas
 
 This repository contains the MATLAB code and anonymized clinical data associated with the original publication. This model is designed to analyze the response dynamics of adult-type diffuse gliomas grade 2 (G2DG) to radiotherapy (RT) and temozolomide (TMZ).
 
@@ -61,7 +61,7 @@ To run the code in this repository, you will need:
 If you use this code or the provided clinical data for your own research, please cite our original publication:
 
 @article{Carmona-Moreno2026,
-  title={Quantitative assessment of early and late cell death induced by radiotherapy and temozolomide in grade 2 diffuse gliomas and its clinical relevance},
+  title={Quantitative Assessment and Clinical Relevance of Radiotherapy and Temozolomide Related Early and Late Cell Death in Grade 2 Diffuse Gliomas},
   author={Carmona-Moreno, F. J. and Gallegos, A. and Hernández-Estrada, Raúl A. and Osorio-Chávez, Miguel A. and Ayala-Hernández, Luis E.},
   journal={Bulletin of Mathematical Biology},
   volume={X},
