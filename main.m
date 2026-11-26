@@ -1,8 +1,7 @@
 %% Simulation of RT and TMZ in G2DG
 % This script reproduces the main results, and figures for 
-% the publication: "Quantitative assessment of early and late cell death 
-% induced by radiotherapy and temozolomide in grade 2 diffuse gliomas and 
-% its clinical relevance"
+% the publication: "Quantitative Assessment and Clinical Relevance of 
+% Radiotherapy and Temozolomide Related Early and Late Cell Death in Grade 2 Diffuse Gliomas"
 %
 % Description: 
 % Loads anonymized clinical data, solves the ODE system for the 
