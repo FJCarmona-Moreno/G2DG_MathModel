@@ -68,7 +68,7 @@ If you use this code or the provided clinical data for your own research, please
   number={X},
   year={2026},
   publisher={Springer Nature},
-  doi={10.XXXX/XXXXX}
+  doi={10.1007/s11538-026-01812-2}
 }
 
 ## 📄 License
